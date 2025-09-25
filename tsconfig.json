@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                 // Modern JS features
+    "module": "CommonJS",               // Node.js compatible
+    "rootDir": "./src",                 // Source folder
+    "outDir": "./dist",                 // Compiled JS output
+    "strict": true,                     // All strict checks enabled
+    "esModuleInterop": true,            // For importing CommonJS modules
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "noImplicitAny": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "sourceMap": true,                  // Debugging support
+    "declaration": true,                // Generate type declarations
+    "declarationMap": true,
+    "types": ["node"],                  // Node.js typings
+    "isolatedModules": true             // Required for ts-node-dev
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}
